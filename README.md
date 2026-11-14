@@ -5,9 +5,9 @@
 
 Here are some ideas to get you started:
 
-<!-- Animated Header Banner -->
+<!-- Header Name Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=MUHAMMAD%20SYAFIQ&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Systems%20%26%20Networking%20%7C%20Full-Stack%20Developer&descAlignY=62&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=1&pause=100000&color=38BDF8&center=true&vCenter=true&width=700&height=80&lines=MUHAMMAD+SYAFIQ" alt="MUHAMMAD SYAFIQ" />
 </div>
 
 <!-- Animated Typing Intro -->
