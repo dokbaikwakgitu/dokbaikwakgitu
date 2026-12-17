@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 ### 👨‍💻 About Me
 
-> *"Passion always beats talent when talent doesn't work hard."*
+> *"Obsession is going to beat talent every time.."*
 
 - 🎓 **Computer Systems & Networking Fresh Graduate**
 - 💻 **Passionate about building** scalable web apps and clean APIs
@@ -42,9 +42,10 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <br/>
-  <!-- Frontend & Mobile -->
+  <!-- Frontend & UI -->
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
   <!-- Backend & Databases -->
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
